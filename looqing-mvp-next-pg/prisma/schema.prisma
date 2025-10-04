@@ -1,0 +1,47 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Lead {
+  id           Int      @id @default(autoincrement())
+  companyName  String
+  contactName  String
+  email        String
+  phone        String
+  category     String
+  city         String
+  suburb       String?
+  description  String?
+  createdAt    DateTime @default(now())
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  role      String
+  name      String?
+  email     String   @unique
+  phone     String?
+  createdAt DateTime @default(now())
+}
+
+model ProviderProfile {
+  id           Int    @id @default(autoincrement())
+  userId       Int
+  companyName  String
+  categories   String
+  tags         String?
+  city         String
+  suburb       String?
+  radiusKm     Int? 
+  deliveryTypes String?
+  bio          String?
+  logoUrl      String?
+  ratingAvg    Float? @default(0)
+  isApproved   Boolean @default(false)
+  User         User   @relation(fields: [userId], references: [id])
+}

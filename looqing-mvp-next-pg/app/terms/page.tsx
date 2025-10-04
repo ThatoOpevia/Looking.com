@@ -1,0 +1,1 @@
+export default function Terms(){ return <div className='section'><div className='container prose'><h1>Terms of Service</h1><p>Standard ToS placeholder.</p></div></div> }

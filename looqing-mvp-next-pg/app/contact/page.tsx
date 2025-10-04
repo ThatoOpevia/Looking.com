@@ -1,0 +1,1 @@
+export default function Contact(){ return <div className='section'><div className='container'><h1 className='text-2xl font-bold'>Contact</h1><p>contact@looqing.com</p></div></div> }

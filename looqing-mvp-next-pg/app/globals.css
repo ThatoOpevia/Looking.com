@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --radius: 12px; }
+
+body { @apply text-slate-800 bg-slate-50; }
+
+.container { @apply max-w-6xl mx-auto px-4; }
+.btn { @apply inline-flex items-center justify-center rounded-lg bg-brand text-white font-semibold px-5 py-3 transition; }
+.btn:hover { @apply bg-brand-dark; }
+.input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2; }
+.label { @apply text-sm font-semibold mb-1 block; }
+.card { @apply bg-white rounded-xl shadow-sm p-5; }
+.section { @apply py-10 md:py-16; }

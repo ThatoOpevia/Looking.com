@@ -1,0 +1,1 @@
+export default function SignIn(){ return <div className='section'><div className='container'><h1 className='text-2xl font-bold'>Sign in</h1><p>Auth coming soon.</p></div></div> }

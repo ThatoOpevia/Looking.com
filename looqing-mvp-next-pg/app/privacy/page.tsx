@@ -1,0 +1,1 @@
+export default function Privacy(){ return <div className='section'><div className='container prose'><h1>Privacy Policy</h1><p>POPIA-aware placeholder. Update before launch.</p></div></div> }
